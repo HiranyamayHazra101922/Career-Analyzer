@@ -1,7 +1,7 @@
 // API-based Career Chatbot for DeepSeek via your Render server
 class CareerChatbot {
     constructor() {
-        this.apiUrl = 'https://your-render-app.onrender.com/api/chat'; // You'll update this later
+        this.apiUrl = 'https://career-analyzer-api.onrender.com'; // You'll update this later
         this.conversationHistory = [];
         this.resumeData = null;
         this.init();
